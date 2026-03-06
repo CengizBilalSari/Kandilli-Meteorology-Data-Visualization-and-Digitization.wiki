@@ -1,30 +1,20 @@
-1. **Long-term warming trend**
+1. ** Warming Chart With Different Scales
+   * Users will give different scale (weekly , daily , monthly..) and they will give starting and end time, the chart needs to be created according to that.
+   * Users will give specific months for the interval and get values for that. 
 
-   * increase in annual average temperature
-   * decade-based shifts in temperature levels
-   * how the last 10 years compare to the historical baseline
+
 
 2. **Shift in seasonal onset**
 
-   * whether the warm season starts earlier
-   * whether the cool season ends later
-   * whether the number of summer-like days is increasing
+   * detection of the start and end of the warm or bad weather days.
+   * whether the warm/cool season end or start
+   * whether the number of summer-like/winter-like  days is increasing
 
-3. **Increase in extreme heat**
+3. **Increase in extreme heat/cool**
 
    * number of days above defined thresholds
    * frequency of the hottest 5% of days
    * consecutive runs of extremely hot days
-
-4. **Weakening of cold extremes**
-
-   * whether very cold days are becoming less frequent
-   * whether frost-like periods are getting shorter
-
-5. **Rightward shift in the temperature distribution**
-
-   * whether the entire distribution is moving toward higher temperatures
-   * whether this reflects not just a few extreme days, but a broader system-wide shift
 
 6. **Change in variability**
 
@@ -32,13 +22,7 @@
    * whether within-year fluctuations have increased
    * whether certain seasons have become less stable
 
-7. **Structural breakpoints**
-
-   * whether the behavior changed after specific years
-   * whether the slope of the trend shifted
-   * whether there is a clear boundary between the historical regime and a new one
-
-8. **Cyclicality / pseudo-cyclicality**
+7. **Cyclicality / pseudo-cyclicality**
 
    * whether there are roughly repeating 5–10 year oscillations
    * whether similar patterns recur across decades

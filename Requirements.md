@@ -1,4 +1,4 @@
-1. ** Warming Chart With Different Scales
+1. **Warming Chart With Different Scales**
    * Users will give different scale (weekly , daily , monthly..) and they will give starting and end time, the chart needs to be created according to that.
    * Users will give specific months for the interval and get values for that. 
 

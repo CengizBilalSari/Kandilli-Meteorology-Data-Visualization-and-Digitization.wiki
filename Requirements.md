@@ -16,13 +16,13 @@
    * frequency of the hottest 5% of days
    * consecutive runs of extremely hot days
 
-6. **Change in variability**
+4. **Change in variability**
 
    * whether temperature has become more volatile
    * whether within-year fluctuations have increased
    * whether certain seasons have become less stable
 
-7. **Cyclicality / pseudo-cyclicality**
+5. **Cyclicality / pseudo-cyclicality**
 
    * whether there are roughly repeating 5–10 year oscillations
    * whether similar patterns recur across decades
